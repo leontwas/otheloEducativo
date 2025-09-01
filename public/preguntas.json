@@ -77,7 +77,7 @@
     "correctAnswer": "Unicode"
   },
   {
-    "question": "¿Qué tipo de compresión no pierde información?",
+    "question": "¿Qué tipo de compresión se logra con el algoritmo LZ77?",
     "type": "choice",
     "options": [
       "Compresión con pérdida",
@@ -130,17 +130,6 @@
       "Un algoritmo de compresión"
     ],
     "correctAnswer": "Un punto de color en una imagen"
-  },
-  {
-    "question": "¿Qué modelo de color utiliza valores para rojo, verde y azul?",
-    "type": "choice",
-    "options": [
-      "RGB",
-      "CMYK",
-      "HSL",
-      "HSV"
-    ],
-    "correctAnswer": "RGB"
   },
   {
     "question": "¿Qué es la digitalización de la información?",
@@ -197,6 +186,226 @@
     ],
     "correctAnswer": "Un valor único que detecta cambios en los datos"
   },
+    {
+    "question": "Según el documento, ¿qué son los datos?",
+    "type": "choice",
+    "options": [
+      "Hechos y cifras crudos sin significado por sí mismos",
+      "Información procesada con contexto y significado",
+      "Solo números y letras organizadas",
+      "Exclusivamente contenido multimedia"
+    ],
+    "correctAnswer": "Hechos y cifras crudos sin significado por sí mismos"
+  },
+  {
+    "question": "¿Qué matemático indio utilizó el sistema binario en el siglo III o IV a.C.?",
+    "type": "choice",
+    "options": [
+      "Gottfried Leibniz",
+      "George Boole",
+      "Pingala",
+      "Claude Shannon"
+    ],
+    "correctAnswer": "Pingala"
+  },
+  {
+    "question": "¿Quién aplicó las ideas de Boole a los circuitos eléctricos en 1937?",
+    "type": "choice",
+    "options": [
+      "Gottfried Leibniz",
+      "Pingala",
+      "Claude Shannon",
+      "David Huffman"
+    ],
+    "correctAnswer": "Claude Shannon"
+  },
+  {
+    "question": "¿Qué tipo de dato en programación se utiliza para valores verdadero/falso?",
+    "type": "choice",
+    "options": [
+      "Enteros (Integer)",
+      "Booleanos (Boolean)",
+      "Flotantes (Float)",
+      "Cadenas (String)"
+    ],
+    "correctAnswer": "Booleanos (Boolean)"
+  },
+  {
+    "question": "¿Qué tipo de datos en programación representa números con decimales?",
+    "type": "choice",
+    "options": [
+      "Enteros (Integer)",
+      "Caracteres (Char)",
+      "Flotantes (Float/Double)",
+      "Booleanos (Boolean)"
+    ],
+    "correctAnswer": "Flotantes (Float/Double)"
+  },
+  {
+    "question": "¿Qué representa el estado 'apagado' en el sistema binario de una computadora?",
+    "type": "choice",
+    "options": [
+      "1",
+      "0",
+      "Verdadero",
+      "Ninguno de los anteriores"
+    ],
+    "correctAnswer": "0"
+  },
+  {
+    "question": "¿Qué filósofo alemán propuso el uso del sistema binario para realizar cálculos?",
+    "type": "choice",
+    "options": [
+      "George Boole",
+      "Gottfried Leibniz",
+      "Claude Shannon",
+      "Pingala"
+    ],
+    "correctAnswer": "Gottfried Leibniz"
+  },
+  {
+    "question": "¿En qué década se creó el código ASCII?",
+    "type": "choice",
+    "options": [
+      "1940",
+      "1950",
+      "1960",
+      "1970"
+    ],
+    "correctAnswer": "1960"
+  },
+  {
+    "question": "¿Qué problema principal resolvió el código Unicode?",
+    "type": "choice",
+    "options": [
+      "La falta de capacidad de almacenamiento",
+      "La incapacidad de los sistemas para procesar números decimales",
+      "La limitación del ASCII para soportar múltiples idiomas",
+      "La velocidad de procesamiento de las computadoras"
+    ],
+    "correctAnswer": "La limitación del ASCII para soportar múltiples idiomas"
+  },
+  {
+    "question": "¿Qué se utiliza para representar un carácter único como una letra o símbolo?",
+    "type": "choice",
+    "options": [
+      "Bit",
+      "Byte",
+      "Megabyte",
+      "Kilobyte"
+    ],
+    "correctAnswer": "Byte"
+  },
+  {
+    "question": "¿En qué contexto se suelen medir las velocidades de internet en bits por segundo?",
+    "type": "choice",
+    "options": [
+      "Almacenamiento de datos",
+      "Velocidad de procesamiento",
+      "Transmisión de datos",
+      "Capacidad de memoria"
+    ],
+    "correctAnswer": "Transmisión de datos"
+  },
+  {
+    "question": "¿Qué tipo de dato en programación representa símbolos individuales como 'a' o 'Z'?",
+    "type": "choice",
+    "options": [
+      "Enteros (Integer)",
+      "Flotantes (Float)",
+      "Caracteres (Char)",
+      "Booleanos (Boolean)"
+    ],
+    "correctAnswer": "Caracteres (Char)"
+  },
+  {
+    "question": "¿Qué desarrolló George Boole en el siglo XIX que fue crucial para la informática?",
+    "type": "choice",
+    "options": [
+      "El sistema binario moderno",
+      "El álgebra de Boole",
+      "El primer circuito eléctrico",
+      "El código ASCII"
+    ],
+    "correctAnswer": "El álgebra de Boole"
+  },
+  {
+    "question": "¿Qué tipo de datos clasificados por su naturaleza incluye números enteros y reales?",
+    "type": "choice",
+    "options": [
+      "Alfanuméricos",
+      "Numéricos",
+      "Multimedia",
+      "Booleanos"
+    ],
+    "correctAnswer": "Numéricos"
+  },
+  {
+    "question": "¿Qué tipo de datos en programación son secuencias de caracteres que forman palabras o frases?",
+    "type": "choice",
+    "options": [
+      "Arreglos (Array)",
+      "Cadenas (String)",
+      "Caracteres (Char)",
+      "Booleanos (Boolean)"
+    ],
+    "correctAnswer": "Cadenas (String)"
+  },
+  {
+    "question": "¿Qué representan los impulsos eléctricos 'prendido' y 'apagado' en una computadora?",
+    "type": "choice",
+    "options": [
+      "1 y 0 respectivamente",
+      "0 y 1 respectivamente",
+      "Verdadero y falso",
+      "Sí y no"
+    ],
+    "correctAnswer": "1 y 0 respectivamente"
+  },
+  {
+    "question": "¿Qué permite la representación de datos en sistemas informáticos?",
+    "type": "choice",
+    "options": [
+      "Solo almacenar información",
+      "Realizar operaciones lógicas y aritméticas",
+      "Exclusivamente mostrar imágenes",
+      "Solo procesar texto"
+    ],
+    "correctAnswer": "Realizar operaciones lógicas y aritméticas"
+  },
+  {
+    "question": "¿Qué unidad de medida representa 'binary digit'?",
+    "type": "choice",
+    "options": [
+      "Byte",
+      "Bit",
+      "Character",
+      "Pixel"
+    ],
+    "correctAnswer": "Bit"
+  },
+  {
+    "question": "¿Qué tipo de datos en programación son colecciones de datos del mismo tipo?",
+    "type": "choice",
+    "options": [
+      "Booleanos (Boolean)",
+      "Arreglos (Array)",
+      "Cadenas (String)",
+      "Flotantes (Float)"
+    ],
+    "correctAnswer": "Arreglos (Array)"
+  },
+  {
+    "question": "¿Qué objetivo principal tenía la creación del código ASCII?",
+    "type": "choice",
+    "options": [
+      "Comprimir datos para ahorrar espacio",
+      "Estandarizar la representación de caracteres en sistemas informáticos",
+      "Soportar todos los idiomas del mundo",
+      "Mejorar la velocidad de procesamiento"
+    ],
+    "correctAnswer": "Estandarizar la representación de caracteres en sistemas informáticos"
+  },
   {
     "question": "¿Qué es la compresión con pérdida?",
     "type": "choice",
@@ -251,17 +460,6 @@
       "1982"
     ],
     "correctAnswer": "1952"
-  },
-  {
-    "question": "¿Qué tipo de compresión introdujeron Lempel y Ziv con LZ77?",
-    "type": "choice",
-    "options": [
-      "Compresión basada en frecuencias de símbolos",
-      "Compresión basada en diccionarios dinámicos",
-      "Compresión con pérdida para imágenes",
-      "Compresión por eliminación de redundancia espacial"
-    ],
-    "correctAnswer": "Compresión basada en diccionarios dinámicos"
   },
   {
     "question": "¿Cómo funciona el algoritmo LZ77?",
@@ -328,5 +526,225 @@
       "92%"
     ],
     "correctAnswer": "83%"
+  },
+  {
+    "question": "¿Qué dispositivo de almacenamiento apareció en 1994 con capacidad de 100 MB a 750 MB?",
+    "type": "choice",
+    "options": [
+      "Zip Disk",
+      "CD ROM",
+      "Disquete Floppy Disk",
+      "DVD"
+    ],
+    "correctAnswer": "Zip Disk"
+  },
+  {
+    "question": "¿Qué investigadores son mencionados como pioneros en la teoría de la información y compresión de datos?",
+    "type": "choice",
+    "options": [
+      "Alan Turing y John von Neumann",
+      "David Huffman, Jacov Ziv y Abraham Lempel",
+      "Bill Gates y Steve Jobs",
+      "Tim Berners-Lee y Vint Cerf"
+    ],
+    "correctAnswer": "David Huffman, Jacov Ziv y Abraham Lempel"
+  },
+  {
+    "question": "¿Qué algoritmo de compresión se basa en reemplazar secuencias de símbolos repetidos por un contador?",
+    "type": "choice",
+    "options": [
+      "Codificación Huffman",
+      "LZ77",
+      "Run-Length Encoding (RLE)",
+      "LZ78"
+    ],
+    "correctAnswer": "Run-Length Encoding (RLE)"
+  },
+  {
+    "question": "¿En qué año se publicó el algoritmo LZ77?",
+    "type": "choice",
+    "options": [
+      "1952",
+      "1977",
+      "1978",
+      "1982"
+    ],
+    "correctAnswer": "1977"
+  },
+  {
+    "question": "¿Qué tipo de compresión utilizan generalmente las imágenes según la presentación?",
+    "type": "choice",
+    "options": [
+      "Compresión sin pérdidas",
+      "Compresión con pérdida",
+      "Compresión adaptativa",
+      "Compresión híbrida"
+    ],
+    "correctAnswer": "Compresión con pérdida"
+  },
+  {
+    "question": "¿Qué elemento fundamental compone una imagen digital según la presentación?",
+    "type": "choice",
+    "options": [
+      "Vectores",
+      "Píxeles",
+      "Mapas de bits",
+      "Capas"
+    ],
+    "correctAnswer": "Píxeles"
+  },
+  {
+    "question": "¿Qué capacidad de almacenamiento tenían los primeros Pendrives según la línea de tiempo presentada?",
+    "type": "choice",
+    "options": [
+      "8 MB a 2 TB",
+      "32 MB a 1 TB",
+      "128 GB a 20 TB",
+      "25 GB a 128 GB"
+    ],
+    "correctAnswer": "8 MB a 2 TB"
+  },
+  {
+    "question": "¿Qué algoritmo de compresión crea un diccionario de secuencias de símbolos nuevas a medida que procesa los datos?",
+    "type": "choice",
+    "options": [
+      "LZ77",
+      "Codificación Huffman",
+      "LZ78",
+      "Run-Length Encoding"
+    ],
+    "correctAnswer": "LZ78"
+  },
+  {
+    "question": "En el algoritmo LZ77, ¿cómo se representan las repeticiones de texto?",
+    "type": "choice",
+    "options": [
+      "Con un contador numérico",
+      "Con referencias a posiciones anteriores",
+      "Eliminando las repeticiones",
+      "Cambiando el formato de codificación"
+    ],
+    "correctAnswer": "Con referencias a posiciones anteriores"
+  },
+  {
+    "question": "¿Qué se necesita para construir un árbol de Huffman?",
+    "type": "choice",
+    "options": [
+      "La posición de cada símbolo en el texto",
+      "Las frecuencias de cada símbolo",
+      "El tamaño total del archivo",
+      "El tipo de dispositivo de almacenamiento"
+    ],
+    "correctAnswer": "Las frecuencias de cada símbolo"
+  },
+  {
+    "question": "En la codificación Huffman, ¿cómo se determina el código binario de cada símbolo?",
+    "type": "choice",
+    "options": [
+      "Por orden alfabético",
+      "Por posición en el texto",
+      "Por frecuencia (más frecuente = código más corto)",
+      "Aleatoriamente"
+    ],
+    "correctAnswer": "Por frecuencia (más frecuente = código más corto)"
+  },
+  {
+    "question": "¿Qué tipo de datos se suelen almacenar en bases de datos NoSQL según la presentación?",
+    "type": "choice",
+    "options": [
+      "Datos estructurados",
+      "Datos no estructurados",
+      "Solo datos numéricos",
+      "Solo datos de texto"
+    ],
+    "correctAnswer": "Datos no estructurados"
+  },
+  {
+    "question": "¿Qué ventaja tiene la compresión de datos en la transmisión de información?",
+    "type": "choice",
+    "options": [
+      "Aumenta la seguridad de los datos",
+      "Los datos se transmiten más rápido",
+      "Mejora la calidad de los datos",
+      "Elimina la necesidad de protocolos de comunicación"
+    ],
+    "correctAnswer": "Los datos se transmiten más rápido"
+  },
+  {
+    "question": "¿Qué dispositivo de almacenamiento tenía una capacidad de 25 GB a 128 GB según la presentación?",
+    "type": "choice",
+    "options": [
+      "Blu-Ray",
+      "Pendrive",
+      "Disco Duro",
+      "Almacenamiento en la Nube"
+    ],
+    "correctAnswer": "Blu-Ray"
+  },
+  {
+    "question": "¿Qué característica define a los datos estructurados?",
+    "type": "choice",
+    "options": [
+      "No siguen un esquema predefinido",
+      "Se almacenan en bases de datos NoSQL",
+      "Poseen formato predefinido y organizado en tablas",
+      "Incluyen principalmente imágenes y videos"
+    ],
+    "correctAnswer": "Poseen formato predefinido y organizado en tablas"
+  },
+  {
+    "question": "¿Qué se entiende por digitalización de la información?",
+    "type": "choice",
+    "options": [
+      "Comprimir datos para ahorrar espacio",
+      "Convertir datos analógicos a digitales (binarios)",
+      "Transmitir datos through de redes",
+      "Almacenar datos en la nube"
+    ],
+    "correctAnswer": "Convertir datos analógicos a digitales (binarios)"
+  },
+  {
+    "question": "¿Qué ocurre con una imagen cuando se comprime con pérdida?",
+    "type": "choice",
+    "options": [
+      "Se mantienen todos los datos originales",
+      "Se pierde información de manera irreversible",
+      "Aumenta su resolución",
+      "Se convierte a formato vectorial"
+    ],
+    "correctAnswer": "Se pierde información de manera irreversible"
+  },
+  {
+    "question": "¿En qué década se desarrollaron las primeras técnicas de compresión manual o con reglas simples?",
+    "type": "choice",
+    "options": [
+      "1920-1930",
+      "1940-1950",
+      "1960-1970",
+      "1980-1990"
+    ],
+    "correctAnswer": "1940-1950"
+  },
+  {
+    "question": "¿Qué representa cada píxel en una imagen digital?",
+    "type": "choice",
+    "options": [
+      "Un algoritmo de compresión",
+      "Un punto de color",
+      "Un carácter de texto",
+      "Un byte de información"
+    ],
+    "correctAnswer": "Un punto de color"
+  },
+  {
+    "question": "Según las primeras conclusiones, ¿cómo evolucionó la capacidad de los dispositivos de almacenamiento?",
+    "type": "choice",
+    "options": [
+      "Siempre creció de forma acelerada",
+      "Creció lentamente al inicio y luego de forma acelerada",
+      "Siempre creció muy lentamente",
+      "Tuvo periodos de crecimiento y decrecimiento"
+    ],
+    "correctAnswer": "Creció lentamente al inicio y luego de forma acelerada"
   }
 ]
