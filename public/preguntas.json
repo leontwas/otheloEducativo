@@ -1,0 +1,332 @@
+[
+  {
+    "question": "¿Qué es la información en comparación con los datos?",
+    "type": "choice",
+    "options": [
+      "Datos sin procesar",
+      "Datos procesados con significado",
+      "Datos en sistema binario",
+      "Datos numéricos"
+    ],
+    "correctAnswer": "Datos procesados con significado"
+  },
+  {
+    "question": "¿Qué tipo de dato utiliza solo los dígitos 0 y 1?",
+    "type": "choice",
+    "options": [
+      "Decimal",
+      "Binario",
+      "Alfanumérico",
+      "Multimedia"
+    ],
+    "correctAnswer": "Binario"
+  },
+  {
+    "question": "¿Cómo se representa la información en una computadora?",
+    "type": "choice",
+    "options": [
+      "En sistema decimal",
+      "En sistema binario (bits)",
+      "En sistema alfanumérico",
+      "En sistema hexadecimal"
+    ],
+    "correctAnswer": "En sistema binario (bits)"
+  },
+  {
+    "question": "¿Qué es un bit?",
+    "type": "choice",
+    "options": [
+      "Un conjunto de 8 bytes",
+      "La unidad más pequeña de datos (0 o 1)",
+      "Un carácter alfanumérico",
+      "Un tipo de codificación"
+    ],
+    "correctAnswer": "La unidad más pequeña de datos (0 o 1)"
+  },
+  {
+    "question": "¿Cuántos bits hay en un byte?",
+    "type": "choice",
+    "options": [
+      "4",
+      "8",
+      "16",
+      "32"
+    ],
+    "correctAnswer": "8"
+  },
+  {
+    "question": "¿Qué código de caracteres utiliza 7 bits y es suficiente para el inglés?",
+    "type": "choice",
+    "options": [
+      "Unicode",
+      "EBCDIC",
+      "ASCII",
+      "UTF-8"
+    ],
+    "correctAnswer": "ASCII"
+  },
+  {
+    "question": "¿Qué estándar de codificación de caracteres admite múltiples idiomas?",
+    "type": "choice",
+    "options": [
+      "ASCII",
+      "EBCDIC",
+      "Unicode",
+      "ISO"
+    ],
+    "correctAnswer": "Unicode"
+  },
+  {
+    "question": "¿Qué tipo de compresión no pierde información?",
+    "type": "choice",
+    "options": [
+      "Compresión con pérdida",
+      "Compresión sin pérdida",
+      "Compresión adaptativa",
+      "Compresión mixta"
+    ],
+    "correctAnswer": "Compresión sin pérdida"
+  },
+  {
+    "question": "¿Para qué se utiliza la compresión de datos?",
+    "type": "choice",
+    "options": [
+      "Aumentar el tamaño de archivos",
+      "Reducir el número de bits para ahorrar espacio",
+      "Eliminar todos los datos redundantes",
+      "Solo para imágenes"
+    ],
+    "correctAnswer": "Reducir el número de bits para ahorrar espacio"
+  },
+  {
+    "question": "¿Qué papel juega la codificación en la transmisión de datos?",
+    "type": "choice",
+    "options": [
+      "Aumentar el ruido en la señal",
+      "Transformar la información en bits para su envío",
+      "Solo para comprimir datos",
+      "Eliminar la necesidad de medios de comunicación"
+    ],
+    "correctAnswer": "Transformar la información en bits para su envío"
+  },
+  {
+    "question": "¿Cómo se representa una imagen digital?",
+    "type": "choice",
+    "options": [
+      "Como una sola onda de sonido",
+      "Como una secuencia de bits",
+      "Como una tabla de base de datos",
+      "Como un único valor numérico"
+    ],
+    "correctAnswer": "Como una secuencia de bits"
+  },
+  {
+    "question": "¿Qué es un píxel?",
+    "type": "choice",
+    "options": [
+      "Un tipo de codificación",
+      "Un punto de color en una imagen",
+      "Un formato de archivo",
+      "Un algoritmo de compresión"
+    ],
+    "correctAnswer": "Un punto de color en una imagen"
+  },
+  {
+    "question": "¿Qué modelo de color utiliza valores para rojo, verde y azul?",
+    "type": "choice",
+    "options": [
+      "RGB",
+      "CMYK",
+      "HSL",
+      "HSV"
+    ],
+    "correctAnswer": "RGB"
+  },
+  {
+    "question": "¿Qué es la digitalización de la información?",
+    "type": "choice",
+    "options": [
+      "Imprimir documentos digitales",
+      "Convertir información analógica a digital",
+      "Eliminar datos innecesarios",
+      "Comprimir archivos multimedia"
+    ],
+    "correctAnswer": "Convertir información analógica a digital"
+  },
+  {
+    "question": "¿Qué son los datos estructurados?",
+    "type": "choice",
+    "options": [
+      "Datos sin formato predefinido",
+      "Datos organizados en tablas con campos definidos",
+      "Solo imágenes y videos",
+      "Datos no organizados"
+    ],
+    "correctAnswer": "Datos organizados en tablas con campos definidos"
+  },
+  {
+    "question": "¿Qué son los datos no estructurados?",
+    "type": "choice",
+    "options": [
+      "Datos en bases de datos relacionales",
+      "Datos sin esquema predefinido (ej. emails, imágenes)",
+      "Solo números y letras",
+      "Datos comprimidos"
+    ],
+    "correctAnswer": "Datos sin esquema predefinido (ej. emails, imágenes)"
+  },
+  {
+    "question": "¿Cómo se asegura la integridad de los datos?",
+    "type": "choice",
+    "options": [
+      "Solo con copias de seguridad",
+      "Con validación, hashes, controles de acceso y cifrado",
+      "Eliminando datos antiguos",
+      "Comprimiendo todos los archivos"
+    ],
+    "correctAnswer": "Con validación, hashes, controles de acceso y cifrado"
+  },
+  {
+    "question": "¿Qué es un hash criptográfico?",
+    "type": "choice",
+    "options": [
+      "Un tipo de compresión",
+      "Un valor único que detecta cambios en los datos",
+      "Un formato de imagen",
+      "Un código de caracteres"
+    ],
+    "correctAnswer": "Un valor único que detecta cambios en los datos"
+  },
+  {
+    "question": "¿Qué es la compresión con pérdida?",
+    "type": "choice",
+    "options": [
+      "Elimina información menos importante para reducir tamaño",
+      "Mantiene todos los datos originales",
+      "Solo se usa en texto",
+      "No reduce el tamaño de archivo"
+    ],
+    "correctAnswer": "Elimina información menos importante para reducir tamaño"
+  },
+  {
+    "question": "¿Qué es la compresión sin pérdida?",
+    "type": "choice",
+    "options": [
+      "Elimina datos para siempre",
+      "Recupera exactamente el original al descomprimir",
+      "Solo se usa en audio",
+      "No es útil para ahorrar espacio"
+    ],
+    "correctAnswer": "Recupera exactamente el original al descomprimir"
+  },
+   {
+    "question": "¿Qué motivó la necesidad de comprimir datos en los primeros años de la informática?",
+    "type": "choice",
+    "options": [
+      "La velocidad de procesamiento era muy lenta",
+      "El espacio de almacenamiento era limitado y costoso",
+      "Los dispositivos de entrada no eran eficientes",
+      "Las redes de comunicación no existían"
+    ],
+    "correctAnswer": "El espacio de almacenamiento era limitado y costoso"
+  },
+  {
+    "question": "¿Qué capacidad de almacenamiento tenían aproximadamente las tarjetas perforadas?",
+    "type": "choice",
+    "options": [
+      "80 bytes a 2 KB",
+      "1 KB a 400 GB",
+      "80 KB a 1.44 MB",
+      "650 MB a 700 MB"
+    ],
+    "correctAnswer": "80 bytes a 2 KB"
+  },
+  {
+    "question": "¿En qué año David A. Huffman desarrolló la codificación que lleva su nombre?",
+    "type": "choice",
+    "options": [
+      "1945",
+      "1952",
+      "1977",
+      "1982"
+    ],
+    "correctAnswer": "1952"
+  },
+  {
+    "question": "¿Qué tipo de compresión introdujeron Lempel y Ziv con LZ77?",
+    "type": "choice",
+    "options": [
+      "Compresión basada en frecuencias de símbolos",
+      "Compresión basada en diccionarios dinámicos",
+      "Compresión con pérdida para imágenes",
+      "Compresión por eliminación de redundancia espacial"
+    ],
+    "correctAnswer": "Compresión basada en diccionarios dinámicos"
+  },
+  {
+    "question": "¿Cómo funciona el algoritmo LZ77?",
+    "type": "choice",
+    "options": [
+      "Asigna códigos más cortos a los símbolos más frecuentes",
+      "Reemplaza repeticiones por referencias a posiciones anteriores",
+      "Elimina información considerada menos importante",
+      "Utiliza un modelo psicoacústico para comprimir audio"
+    ],
+    "correctAnswer": "Reemplaza repeticiones por referencias a posiciones anteriores"
+  },
+  {
+    "question": "En la codificación de Huffman, ¿cómo se asignan los códigos binarios?",
+    "type": "choice",
+    "options": [
+      "Los símbolos más frecuentes reciben códigos más largos",
+      "Todos los símbolos reciben códigos de la misma longitud",
+      "Los símbolos más frecuentes reciben códigos más cortos",
+      "Se asignan códigos aleatoriamente"
+    ],
+    "correctAnswer": "Los símbolos más frecuentes reciben códigos más cortos"
+  },
+  {
+    "question": "¿Qué ventaja principal ofrece la compresión de datos?",
+    "type": "choice",
+    "options": [
+      "Aumenta la seguridad de los datos",
+      "Mejora la calidad de la información",
+      "Permite almacenar más datos en menos espacio",
+      "Elimina la necesidad de backups"
+    ],
+    "correctAnswer": "Permite almacenar más datos en menos espacio"
+  },
+  {
+    "question": "¿Qué se entiende por 'compresión sin pérdidas'?",
+    "type": "choice",
+    "options": [
+      "Compresión que elimina información menos importante",
+      "Compresión que permite reconstruir exactamente el original",
+      "Compresión que solo funciona con texto",
+      "Compresión que reduce más el tamaño pero pierde calidad"
+    ],
+    "correctAnswer": "Compresión que permite reconstruir exactamente el original"
+  },
+  {
+    "question": "En el ejemplo de Huffman con 'AAAAABBC', ¿cuántos bits se ahorraron respecto al ASCII?",
+    "type": "choice",
+    "options": [
+      "11 bits",
+      "53 bits",
+      "64 bits",
+      "75 bits"
+    ],
+    "correctAnswer": "53 bits"
+  },
+  {
+    "question": "Según la presentación, ¿qué porcentaje de compresión se logró en el ejemplo de Huffman?",
+    "type": "choice",
+    "options": [
+      "64%",
+      "75%",
+      "83%",
+      "92%"
+    ],
+    "correctAnswer": "83%"
+  }
+]
